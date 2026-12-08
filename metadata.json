@@ -1,0 +1,6 @@
+{
+  "name": "SHAH MANAGER — Shah di Biryani",
+  "description": "Offline-first restaurant management PWA for Shah di Biryani (Haripur, KPK): POS ordering, 80mm thermal receipts, daily cooking & recipes, inventory, expenses, leftovers, and profit analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
